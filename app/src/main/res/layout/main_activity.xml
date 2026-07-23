@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recomenda-me"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp"/>
+
+        <!-- Nome do filme/série -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nome do filme ou série"
+            android:layout_marginTop="8dp"/>
+
+        <EditText
+            android:id="@+id/etTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex: Duna, Friends, Stranger Things"
+            android:padding="12dp" />
+
+        <!-- Humor -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seu humor"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/etHumor"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Ex: triste, pensativo"
+            android:padding="12dp"/>
+
+        <!-- Tempo disponível -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tempo disponível"
+            android:layout_marginTop="16dp"/>
+
+        <Spinner
+            android:id="@+id/spTempo"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <!-- Preferências (checkboxes) -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Preferências"
+            android:layout_marginTop="16dp"/>
+
+        <CheckBox
+            android:id="@+id/cbComedia"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Quero algo mais leve" />
+
+        <CheckBox
+            android:id="@+id/cbAcao"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Ação" />
+
+        <CheckBox
+            android:id="@+id/cbDrama"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Drama" />
+
+        <CheckBox
+            android:id="@+id/cbPlotTwist"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Mistério" />
+
+        <CheckBox
+            android:id="@+id/cbFamilyFriendly"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Conteúdo família (menos pesado)" />
+
+        <!-- Detalhes -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detalhes Extras"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/etPreferencias"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:gravity="top"
+            android:hint="Ex.: quero algo com final feliz, sem terror, etc."
+            android:inputType="textMultiLine"
+            android:minHeight="88dp"
+            android:padding="12dp" />
+
+        <!-- Botão montar/gerar prompt -->
+        <Button
+            android:id="@+id/btnPrompt"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="18dp"
+            android:text="Montar prompt" />
+
+    </LinearLayout>
+</ScrollView>

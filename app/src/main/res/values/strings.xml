@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">TrabalhoPDM</string>
+    <string name="action_go">Go</string>
+    <string name="baking_title">Baking with Gemini</string>
+    <string name="label_prompt">Prompt</string>
+    <string name="prompt_placeholder">Provide a recipe for the baked goods in the image</string>
+    <string name="image1_description">Cupcake</string>
+    <string name="image2_description">Cookies</string>
+    <string name="image3_description">Cake</string>
+    <string name="results_placeholder">(Results will appear here)</string>
+
+
+        <string-array name="spTempo">
+            <item>Menos Que Meia Hora</item>
+            <item>Menos Que Uma Hora</item>
+            <item>Menos Que Uma Hora E Meia</item>
+            <item>Menos Que Duas Horas</item>
+            <item>Menos Que Duas Horas E Meia</item>
+            <item>Menos Que Tres Horas</item>
+            <item>Menos Que Tres Horas E Meia</item>
+            <item>Mais Que Tres Horas E Meia</item>
+        </string-array>
+</resources>
